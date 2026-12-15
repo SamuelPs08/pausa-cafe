@@ -39,13 +39,13 @@
 <p>Tostamos lotes pequeños de altura y horneamos cada mañana para ofrecerte el mejor sabor.</p>
 <a href="#Menú">EXPLORAR LA CARTA</a>
 
-<nav>
+<section>
 <ul>
     <li>
         <button type="button" data-indice="0">
         <strong>01. Barra de Especialidad</strong>
         <span>ACTIVO</span> 
-        <p>Espresso de origen unico y textura sedosa</p>
+        <span>Espresso de origen unico y textura sedosa</span>
     </button>
 </li>
 
@@ -53,7 +53,7 @@
         <button type="button" data-indice="1">
         <strong>02. Reposteria del Día</strong> 
         <span>VER</span>
-        <p>Mantequilla fermentada, cardamomo y masa madre</p>
+        <span>Mantequilla fermentada, cardamomo y masa madre</span>
         </button>
     </li>
 
@@ -61,7 +61,7 @@
         <button type="button" data-indice="2">
         <strong>03. Métodos de Preparación</strong>
         <span>VER</span>
-        <p>V60, Chemex y cold brew de 18 horas</p>
+        <span>V60, Chemex y cold brew de 18 horas</span>
         </button>
     </li>
 
@@ -70,7 +70,7 @@
         <button type="button" data-indice="3">
         <strong>04. El Salón de Roble</strong>
         <span>VER</span>
-        <p>Luz cálida, música acustica y terraza interior</p>
+        <span>Luz cálida, música acustica y terraza interior</span>
         </button>
     </li>
 
@@ -78,11 +78,11 @@
         <button type="button" data-indice="4">
         <strong>05. Notas de Origen</strong>
         <span>VER</span>
-        <p>Trazabilidad y tueste seco cada semana</p>
+        <span>Trazabilidad y tueste seco cada semana</span>
         </button>
     </li>
 </ul>
-</nav>
+</section>
 
 <section>
 <div>
@@ -132,34 +132,279 @@
 </div>
 </section>
 
-
+<hr>
 <article>
     <p>En Pausa Café creemos que una buena taza pide tiempo. Elegimos granos lavados de altura, fermentamos nuestras masas durante dos días y cuidamos el silencio luminoso del salón para que cada visita se sienta como una pausa genuina en medio de la ciudad. </p>
 </article>
+<hr>
+
+<section id="Menú" aria-labelledby="carta">
+    <p> Seleccion diaria</p>
+    <h2 id="carta">La Carta</h2>
+
+    <div role="tablist" aria-label="Categorias de la carta">
+        <button 
+        type="button"
+         id="tab-cafe" 
+         role="tab" 
+         aria-selected="true" 
+         aria-controls="panel-cafe" 
+         tabindex="0">
+            Especialidades de Café
+        </button>
+
+        <button
+      type="button"
+      id="tab-reposteria"
+      role="tab"
+      aria-selected="false"
+      aria-controls="panel-reposteria"
+      tabindex="-1">
+      Repostería artesanal
+    </button>
+
+        <button
+      type="button"
+      id="tab-temporada"
+      role="tab"
+      aria-selected="false"
+      aria-controls="panel-temporada"
+      tabindex="-1">
+      De temporada
+    </button>
+    </div>
+
+    <section 
+    id="panel-cafe" 
+    role="tabpanel" 
+    aria-labelledby="tab-cafe" 
+    tabindex="0">
+    <ul>
+        <li>
+            <article>
+                    <h3>Espresso Doble de la Casa</h3>
+                    <p>Chiapas lavado · Notas a cacao amargo, avellana y cáscara de naranja.</p>
+                    <p><data value="52">$52</data></p>
+            </article>
+        </li>
+
+        <li> 
+            <article>
+                    <h3>Flat White</h3>
+                    <p>180 ml de textura sedosa con espresso doble de tueste medio.</p>
+                    <p><data value="68">$68</data></p>
+            </article>
+        </li>
+
+        <li>
+            <article>
+                    <h3>Latte de Vainilla Natural</h3>
+                    <p>Infusión de vaina de Papantla hecha en casa, espresso y leche vaporizada.</p>
+                    <p><data value="76">$76</data></p>
+            </article>
+        </li>
+
+        <li>
+            <article>
+                <h3>Cortado Pausa</h3>
+                <p>Doble ristretto equilibrado con microespuma tibia en vaso de cristal.</p>
+                <p><data value="60">$60</data></p> 
+            </article>
+        </li>
+
+        <li>
+            <article>
+                <h3>Filtrado V60 · Origen Oaxaca</h3>
+                <p>Extracción limpia y aromática con notas de durazno y miel de azahar.</p>
+                <p><data value="78">$78</data></p>
+            </article>
+        </li>
+
+        <li>
+            <article>
+                <h3>Americano de Taza Larga</h3>
+                <p>Espresso doble servido sobre agua filtrada a 92 °C.</p>
+                <p><data value="56">$56</data></p>
+            </article>
+        </li>
+    </ul>
+</section>
+
+<section 
+id="panel-reposteria"
+role="tabpanel"
+aria-labelledby="tab-reposteria"
+tabindex="0"
+hidden>
+<ul>
+    <li>
+        <article>
+                <h3>Croissant Clásico</h3>
+                <p>27 láminas crujientes con mantequilla fermentada de rancho.</p>
+                <p><data value="58">$58</data></p>
+        </article>
+    </li>
+
+     <li>
+        <article>
+                <h3>Pain au Chocolat</h3>
+                <p>Doble barra de chocolate oaxaqueño al 70% envuelta en hojaldre tibio.</p>
+                <p><data value="68">$68</data></p>
+        </article>
+    </li>
+
+
+     <li>
+        <article>
+                <h3>Galette de Higo y Almendra</h3>
+                <p>Base rústica de harina integral con crema frangipane e higos frescos.</p>
+                <p><data value="78">$78</data></p>
+        </article>
+    </li>
+
+      <li>
+        <article>
+                <h3>Nudo de Cardamomo</h3>
+                <p>Masa brioche trenzada con cardamomo verde molido al momento.</p>
+                <p><data value="65">$65</data></p>
+        </article>
+    </li>
+
+    <li>
+        <article>
+                <h3>Tarta Vasca Quemada</h3>
+                <p>Centro cremoso de queso artesanal con corteza caramelizada.</p>
+                <p><data value="92">$92</data></p>
+        </article>
+    </li>
+
+    <li>
+        <article>
+                <h3>Hogaza de Masa Madre (Rebanada)</h3>
+                <p>Tostada al momento con mantequilla batida y mermelada de guayaba.</p>
+                <p><data value="62">$62</data></p>
+        </article>
+    </li>
+</ul>
+</section>
+
+    <section 
+    id="panel-temporada"
+    role="tabpanel"
+    aria-labelledby="tab-temporada"
+    tabindex="0"
+    hidden> 
+    <ul>
+    <li>
+        <article>
+                <h3>Cold Brew Tónica & Naranja</h3>
+                <p>Maceración de 18 horas sobre hielo claro, agua quina y aceite de naranja.</p>
+                <p><data value="78">$78</data></p>
+        </article>
+    </li>
+
+    <li>
+        <article>
+                <h3>Matcha Ceremonial Uji</h3>
+                <p>Batido con chasen de bambú, servido frío o caliente con leche de avena.</p>
+                <p><data value="82">$82</data></p>
+        </article>
+    </li>
+
+    <li>
+        <article>
+                <h3>Chai Especiado de la Casa</h3>
+                <p>Té negro Assam cocido a fuego lento con jengibre fresco, clavo y canela.</p>
+                <p><data value="74">$74</data></p>
+        </article>
+    </li>
+
+    <li>
+        <article>
+                <h3>Affogato de Helado de Leche</h3>
+                <p>Helado artesanal de nata bañado en espresso doble recién extraído.</p>
+                <p><data value="86">$86</data></p>
+        </article>
+    </li>
+    </ul>
+</section>
+</section>
+
+
+<section>
+<p>Fotografias del establecimiento</p>
+<h2 id="espacio">El espacio</h2>
+<p> Maderas claras, luz de mañana y una barra abierta para ver cada extracción de cerca. </p>
 
 
 <div>
-    <p>Seleccion Diaria</p>
-    <h2 id="Menú">La Carta</h2>
-
-
+<figure>
+    <figcaption>
+        <img src="assets/images/mesas-para-quedarse.png" alt="Mesas para quedarse">
+        <p>Lámina I · Salón</p>
+        <h3>Mesas para quedarse</h3>
+        <p>Espacios amplios con luz natural y enchufes discretos para leer o trabajar.</p>
+        </figcaption>
+</figure>
 </div>
 
 
+<div>
+<figure>
+    <figcaption>
+    <img src="assets/images/horneado-cada-mañana.png" alt="Horneado cada mañana">
+    <p>Lámina II · Obrador</p>
+    <h3>Horneado cada mañana</h3>
+    <p>Vitrina viva con piezas recién salidas del horno a primera hora y al mediodía.</p>
+    </figcaption>
+</figure>
+</div>
 
 
+<div>
+<figure>
+    <figcaption>
+    <img src="assets/images/oficio-cada-taza.png" alt="Oficio en cada taza">
+    <p>Lámina III · Barra</p>
+    <h3>Oficio en cada taza</h3>
+    <p>Métodos filtrados preparados al momento frente a nuestra barra de madera.</p>
+    </figcaption>
+</figure>
+</div>
+</section>
+
+<section>
+    <article>
+        <p>Horarios y ubicacion</p>
+        <h2 id="ubicacion">Visitanos</h2>
+        <p>No necesitas reservación. Pasa por un espresso rápido en la barra o quédate toda la mañana en el salón interior</p>
+        <a href="https://www.google.com/maps/search/?api=1&query=Calle+Colima+184%2C+Roma+Norte"
+  target="_blank"
+  rel="noopener noreferrer">
+  Ver en mapa (abre en una pestaña nueva)</a>
+</article>
+
+<article>
+    <ul>
+        <li>Dirección Calle Colima 184, Col. Roma Norte</li>
+        <hr>
+         <li>Lunes a Viernes 07:30 a 20:00</li>
+        <hr>
+         <li>Sábado y Domingo 08:30 a 19:00</li>
+        <hr>
+         <li>Comodidades Wi-Fi de fibra · Terraza · Pet friendly</li>
+        <hr>
+        <li>Contacto hola@pausacafe.mx</li>
+        <hr>
+    </ul>
+</article>
+</section>
 
 
 </main>
-
-
-
-
-
-
-
 <footer>
-
+<h4>PAUSA CAFÉ</h4>
+<p> Café de Especialidad & Repostería Artesanal · Roma Norte </p>
 </footer>
 </body>
 </html>
