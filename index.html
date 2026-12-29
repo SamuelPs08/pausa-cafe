@@ -5,9 +5,8 @@
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <title>Pausa Café</title>
     <link rel="stylesheet" href="css/styles.css">
-    <script src="js/main.js" defer></script>
     <meta name="description" content="Pausa Café es un lugar donde puedes disfrutar de un buen café y relajarte.">
-    <link rel="icon" href="/assets/icons/coffee-cups.png" type="image/png">
+    <link rel="icon" href="assets/icons/coffee-cups.png" type="image/png">
 
 </head>
 <body>
@@ -39,100 +38,112 @@
 <p>Tostamos lotes pequeños de altura y horneamos cada mañana para ofrecerte el mejor sabor.</p>
 <a href="#Menú">EXPLORAR LA CARTA</a>
 
-<section>
+<div class="recorrido-layout">
+<section class="recorrido-selector">
 <ul>
     <li>
-        <button type="button" data-indice="0">
+        <button type="button"
+        data-image="assets/images/Barra-de-especialidad.jpg"
+        data-alt="Barra de especialidad"
+        data-kicker="01 · Barra Principal"
+        data-title="Espresso calibrado al alba"
+        data-desc="Nuestra barra de roble recibe los primeros rayos del día con extracciones de tueste medio, notas a cacao tostado y mandarina dulce."
+        aria-pressed="true"
+        >
         <strong>01. Barra de Especialidad</strong>
-        <span>ACTIVO</span> 
+        <span class="estado">ACTIVO</span>
         <span>Espresso de origen unico y textura sedosa</span>
     </button>
 </li>
 
     <li>
-        <button type="button" data-indice="1">
+        <button type="button"
+        data-image="assets/images/Reposteria-del-dia.webp"
+        data-alt="Reposteria del Día"
+        data-kicker="02 · Obrador Diario"
+        data-title="Hojaldre de 48 horas de fermentación"
+        data-desc="Croissants de cardamomo, roles de canela y galettes de fruta de temporada salen del horno a las 07:30 y a las 11:00."
+        aria-pressed="false"
+        >
         <strong>02. Reposteria del Día</strong> 
-        <span>VER</span>
+        <span class="estado">VER</span>
         <span>Mantequilla fermentada, cardamomo y masa madre</span>
         </button>
     </li>
 
     <li>
-        <button type="button" data-indice="2">
+        <button type="button"
+        data-image="assets/images/cafe-filtrado-metodo-sifon.avif"
+        data-alt="Métodos de Preparación"
+        data-kicker="03 · Métodos Filtrados"
+        data-title="Extracción lenta en V60 y Kalita"
+        data-desc="Granos lavados y naturales de Chiapas y Oaxaca preparados frente a ti, resaltando acidez limpia y dulzor floral."
+        aria-pressed="false"
+        >
         <strong>03. Métodos de Preparación</strong>
-        <span>VER</span>
+        <span class="estado">VER</span>
         <span>V60, Chemex y cold brew de 18 horas</span>
         </button>
     </li>
 
 
     <li>
-        <button type="button" data-indice="3">
+        <button type="button"
+        data-image="assets/images/cafe-business-plan.jpg"
+        data-alt="El Salón de Roble"
+        data-kicker="04 · El Establecimiento"
+        data-title="Mesas de roble y luz natural"
+        data-desc="Un salón tranquilo pensado para leer el periódico, conversar con calma o trabajar durante la mañana con conexión estable."
+        aria-pressed="false"
+        >
         <strong>04. El Salón de Roble</strong>
-        <span>VER</span>
+        <span class="estado">VER</span>
         <span>Luz cálida, música acustica y terraza interior</span>
         </button>
     </li>
 
     <li>
-        <button type="button" data-indice="4">
+        <button type="button"
+        data-image="assets/images/notas-origen.jpg"
+        data-alt="Notas de Origen"
+        data-kicker="05 · Origen y Tueste"
+        data-title="Cosecha directa de pequeños productores"
+        data-desc="Trabajamos con fincas de Pluma Hidalgo y Sierra Madre, ajustando cada curva de tueste semanalmente en nuestro taller."
+        aria-pressed="false"
+        >
         <strong>05. Notas de Origen</strong>
-        <span>VER</span>
+        <span class="estado">VER</span>
         <span>Trazabilidad y tueste seco cada semana</span>
         </button>
     </li>
 </ul>
 </section>
 
-<section>
-<div>
+<section class="recorrido-presentacion" aria-live="polite">
+  <div>
     <figure>
-        <img src="assets/images/Barra-de-especialidad.jpg" alt="Barra de especialidad"> 
+      <img
+        id="imagen-recorrido"
+        src="assets/images/Barra-de-especialidad.jpg"
+        alt="Barra de especialidad">
     </figure>
-<span>01. BARRA PRINCIPAL</span>
-<h2 >Espresso calibrado al alba</h2>
-<p>Nuestra barra de roble recibe los primeros rayos del día con extracciones de tueste medio, notas a cacao tostado y mandarina dulce.</p>
-</div>
 
-<div>
-    <figure>
-        <img src="assets/images/Reposteria-del-dia.webp" alt="Reposteria del dia">
-    </figure>
-<span>02. OBRADOR DIARIO</span>
-<h2>Hojaldre de 48 horas de fermentación</h2>
-<p>Croissants de cardamomo, roles de canela y galettes de fruta de temporada salen del horno a las 07:30 y a las 11:00.</p>
-</div>
+    <span id="etiqueta-recorrido">
+      01 · Barra principal
+    </span>
 
+    <h2 id="titulo-recorrido">
+      Espresso calibrado al alba
+    </h2>
 
-<div>
-    <figure>
-        <img src="assets/images/cafe-filtrado-metodo-sifon.avif" alt="Cafe filtrado">
-        </figure>
-    <span>03. METODOS FILTRADOS</span>
-    <h2>Extracción lenta en V60 y Kalita</h2>
-    <p>Granos lavados y naturales de Chiapas y Oaxaca preparados frente a ti, resaltando acidez limpia y dulzor floral.</p>
-</div>
-
-<div>
-    <figure>
-        <img src="assets/images/cafe-business-plan.jpg" alt="Instalaciones del cafe">
-    </figure>
-    <span>04. EL ESTABLECIMIENTO</span>
-    <h2>Mesas de roble y luz natural</h2>
-    <p>Un salón tranquilo pensado para leer el periódico, conversar con calma o trabajar durante la mañana con conexión estable.</p>
-</div>
-
-<div>
-    <figure>
-        <img src="assets/images/notas-origen.jpg" alt="Notas de origen y tueste">
-    </figure>
-    <span>05. ORIGEN Y TUESTE</span>
-    <h2>Cosecha directa de pequeños productores</h2>
-    <p>Trabajamos con fincas de Pluma Hidalgo y Sierra Madre, ajustando cada curva de tueste semanalmente en nuestro taller.</p>
-</div>
+    <p id="descripcion-recorrido">
+      Nuestra barra de roble recibe los primeros rayos del día con extracciones
+      de tueste medio, notas a cacao tostado y mandarina dulce.
+    </p>
+  </div>
 </section>
+</div>
 
-<hr>
 <article>
     <p>En Pausa Café creemos que una buena taza pide tiempo. Elegimos granos lavados de altura, fermentamos nuestras masas durante dos días y cuidamos el silencio luminoso del salón para que cada visita se sienta como una pausa genuina en medio de la ciudad. </p>
 </article>
@@ -331,28 +342,28 @@ hidden>
 </section>
 
 
-<section>
+<section class="espacio" id="espacio">
 <p>Fotografias del establecimiento</p>
-<h2 id="espacio">El espacio</h2>
+<h2>El Espacio</h2>
 <p> Maderas claras, luz de mañana y una barra abierta para ver cada extracción de cerca. </p>
 
-
-<div>
+<div class="espacio-galeria">
+<div class="espacio-tarjeta">
 <figure>
+    <img src="assets/images/mesas-para-quedarse.png" alt="Mesas de madera junto a ventanas con luz natural">
     <figcaption>
-        <img src="assets/images/mesas-para-quedarse.png" alt="Mesas para quedarse">
         <p>Lámina I · Salón</p>
         <h3>Mesas para quedarse</h3>
         <p>Espacios amplios con luz natural y enchufes discretos para leer o trabajar.</p>
-        </figcaption>
+    </figcaption>
 </figure>
 </div>
 
 
-<div>
+<div class="espacio-tarjeta">
 <figure>
+    <img src="assets/images/horneado-cada-mañana.png" alt="Piezas de repostería artesanal recién horneadas">
     <figcaption>
-    <img src="assets/images/horneado-cada-mañana.png" alt="Horneado cada mañana">
     <p>Lámina II · Obrador</p>
     <h3>Horneado cada mañana</h3>
     <p>Vitrina viva con piezas recién salidas del horno a primera hora y al mediodía.</p>
@@ -361,15 +372,16 @@ hidden>
 </div>
 
 
-<div>
+<div class="espacio-tarjeta">
 <figure>
+    <img src="assets/images/oficio-cada-taza.png" alt="Preparación de café filtrado en la barra">
     <figcaption>
-    <img src="assets/images/oficio-cada-taza.png" alt="Oficio en cada taza">
     <p>Lámina III · Barra</p>
     <h3>Oficio en cada taza</h3>
     <p>Métodos filtrados preparados al momento frente a nuestra barra de madera.</p>
     </figcaption>
 </figure>
+</div>
 </div>
 </section>
 
@@ -386,16 +398,11 @@ hidden>
 
 <article>
     <ul>
-        <li>Dirección Calle Colima 184, Col. Roma Norte</li>
-        <hr>
-         <li>Lunes a Viernes 07:30 a 20:00</li>
-        <hr>
-         <li>Sábado y Domingo 08:30 a 19:00</li>
-        <hr>
-         <li>Comodidades Wi-Fi de fibra · Terraza · Pet friendly</li>
-        <hr>
-        <li>Contacto hola@pausacafe.mx</li>
-        <hr>
+        <li>Dirección: Calle Colima 184, Col. Roma Norte</li>
+         <li>Lunes a Viernes: 07:30 a 20:00</li>
+         <li>Sábado y Domingo: 08:30 a 19:00</li>
+         <li>Comodidades: Wi-Fi de fibra · Terraza · Pet friendly</li>
+        <li>Contacto: hola@pausacafe.mx</li>
     </ul>
 </article>
 </section>
@@ -406,5 +413,6 @@ hidden>
 <h4>PAUSA CAFÉ</h4>
 <p> Café de Especialidad & Repostería Artesanal · Roma Norte </p>
 </footer>
+<script src="js/main.js"></script>
 </body>
 </html>
