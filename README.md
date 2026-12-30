@@ -26,13 +26,13 @@ Con ambos dispositivos en la misma red, abre `http://IP_LAN:PUERTO`. Sustituye `
 
 ## Capturas de pantalla
 ### Página completa
-![Vista completa de Pausa Café](<Pausa-Café-vista completa.png>)
+![Vista completa de Pausa Café](<assets/screenshots/Pausa-Café-vista completa.png>)
 
 ### Vista desde una laptop
-![Página web desde una laptop](Pausa-Café-vista-laptop.png)
+![Página web desde una laptop](assets/screenshots/Pausa-Café-vista-laptop.png)
 
 ### Vista desde una tableta
-![Página web desde una tableta](Pausa-Café-vista-tableta.png)
+![Página web desde una tableta](assets/screenshots/Pausa-Café-vista-tableta.png)
 
 ### Vista desde un celular
-![Página web desde el celular](Pausa-Café-vista-celular.png)
+![Página web desde el celular](assets/screenshots/Pausa-Café-vista-celular.png)
