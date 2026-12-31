@@ -36,3 +36,9 @@ Con ambos dispositivos en la misma red, abre `http://IP_LAN:PUERTO`. Sustituye `
 
 ### Vista desde un celular
 ![Página web desde el celular](assets/screenshots/Pausa-Café-vista-celular.png)
+
+## Enlace de la página
+https://samuelps08.github.io/pausa-cafe/
+
+## Aclaración
+La ubicación y contacto son ficticias, no reales.
